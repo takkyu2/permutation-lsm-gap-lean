@@ -1,0 +1,10 @@
+PalomarSubmission commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+metadata: version=v0.4 result_origin=original repository_role=substantive-development targets=59
+orcids: ['0009-0002-7439-7066']
+comparator.json: keys=['challenge_module', 'permitted_axioms', 'solution_module', 'theorem_names'] axioms=['propext', 'Classical.choice', 'Quot.sound']
+license: LICENSE Apache-2.0 sha256=cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+toolchain: leanprover/lean4:v4.36.0 (v4.36.0) packages=9 mathlib=fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+sources: files_checked=122 errors=[] max_lines=958
+Challenge.lean: lines=958/1000 bytes=45839/102400
+tree: files=151 bytes=709114/524288000
+RESULT: PASS (0 errors)

@@ -1,0 +1,7 @@
+comparator.json SHA-256 a515c07e94efe155d9742aca4aa4a3ac8d24acb062cfa5951d6103895595960b
+59 named statements and dependency axioms checked
+/opt/palomar/bin/con-ron --jobs=2 --verified
+con-ron SHA-256 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+lake comparator exit 0

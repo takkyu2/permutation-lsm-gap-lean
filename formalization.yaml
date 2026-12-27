@@ -1,0 +1,957 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Permutation-Sector Spectral Gaps in Quantum Lattice Systems",
+    "description": "We formalize 59 nonperturbative theorems on permutation-sector spectral gaps, one-particle and multi-particle twist curvatures, quantum-metric obstructions, and lowest non-symmetric representation ordering in quantum lattice systems. First, for a unitary representation of the finite symmetric group S_I on a complex inner product space E (possibly a common invariant domain) and a ground-energy-shifted nonnegative symmetric linear Hamiltonian H with normalized symmetric ground vector Omega (without assuming simplicity, reality, or finite dimension), the Reynolds projector Q_i = P_{Stab(i)} - P_B maps equivariant unit families V_i = U_i Omega into the full standard (augmentation) isotypic subspace with squared norm 1 - S(q)/N, and averaging opposite momenta +q and -q yields the exact f-sum identity and the gap bound Delta_ns <= Delta_st <= ((N - 1)/(N - S(q))) (1 - cos q) kappa_x whenever S(q) < N (LSM.reynolds, LSM.structure_factor, LSM.multiplicity, LSM.two_directions, LSM.nearest). We instantiate this bound for nearest-neighbor lattice hopping coupled to an arbitrary density-dependent symmetric operator W(n) on an arbitrary complex bath space F (LSM.Bath.density_bath), extend it to approximate symmetric ground nets along any nontrivial filter at fixed volume (LSM.Bath.threshold), and construct an explicit 18-state real two-particle three-site shared-bath doublet with degenerate ground states where one-sided orientation averaging fails strictly, M_+ < M_- (LSM.Doublet.real_symmetries, LSM.Doublet.degenerate_ground). Second, on any finite connected configuration graph with strictly positive rate t_e > 0 on each individual physical transition and arbitrary real diagonal potential D, the ground energy E(A) under a per-length twist A = theta/L is C^2 at A = 0 with unique positive normalized ground state p and curvature E''(0) = 2 min_f sum_e t_e p_u p_v (d_e + f_v - f_u)^2 realized uniquely by the parallel-transport tangent i f p (LSM.Raw.curvature_formula). For a color subset C of size l, we prove the two-color winding bound Delta_C(k l) <= k^2 E_C''(0)/2 (vanishing iff L divides l; LSM.Raw.winding_lsm), clarify that two-color sectors include bosonic states (LSM.Raw.boson_scope, LSM.Raw.all_labels, LSM.Raw.single_label), show that enforcing positivity only after summing parallel transitions admits a zero-curvature, positive-gap counterexample for every L >= 3 (LSM.Signed.path_signs), and derive the dressed standard-sector bound p_d Delta_st <= k^2 E_i''(0)/2 together with lower bounds on sqrt(p_d) from the bare weight and quantum metric g_AA (LSM.Raw.tagged_sector, LSM.Raw.dressed_twist; when the standard sector is empty, p_d = 0 and the product inequality remains valid without interpreting sInf of the empty set as a physical gap). Third, taking the twist derivative at fixed finite volume before any sequence limit, we construct three translation-invariant lattice counterexamples to curvature-only bounds: (a) a vacancy/cut seat model with uniform density, g_AA = (N^2 - 1)/12, p_d = 0, a = 2v, and Delta_st = 2J(1 - cos(pi/N)), whose full ground-state data tuple (S, g_AA, a, {(Omega(A), E(A))}_{|A| < k/2}) is independent of J at every size, ruling out any decision predicate for fixed-constant bounds or ratio boundedness based on ground-state geometry and twist branches (LSM.Seat.*); (b) a fixed-rate movable obstacle model at arbitrary positive density rho > 0 with S -> 1, a -> 0, and liminf L^2 Delta_ns >= pi^2 t (LSM.Block.*); and (c) an auxiliary-free pure-boson ring of N = L >= 122 particles with standard unit hopping and a size-dependent occupation-only potential satisfying S <= 3, limsup L a <= 2, and liminf L^2 Delta_ns >= pi^2 (LSM.Pure.*). Fourth, for unit-occupancy N-site rings (N >= 4) with collective cycle rate J > 0 and pair exchange eps > 0, we prove from first principles irreducibility and equivalence of the two-row harmonic models, identify [N-1,1] and [N-2,2] with the full transposition-Laplacian eigenspaces, exclude all other non-symmetric irreps strictly above 2(N - 1) eps, and obtain the exact crossing Delta_ns = min(N eps + 2J(1 - cos(2pi/N)), 2(N - 1) eps) together with all five S_4 floors 0, 10, 6, 8, 24 at N = 4, J = 3, eps = 1 (LSM.Ring.*). Finally, on all 625 configurations of four particles on a five-site repulsive Bose-Hubbard ring, we prove ground-state simplicity and symmetry for every real U, classify all five S_4 sectors across colliding orbits, verify [3,1] dominance at U = 0, and prove by exact rational Schur-complement estimates that at U = 1000 the three-row sector [2,1,1] is the unique lowest non-symmetric representation, strictly separated from [2,2], [3,1], and [1^4] (LSM.BH.*). All 59 targets are verified in Lean 4.36.0 using only Lean's three standard axioms by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Permutation-Sector Spectral Gaps in Quantum Lattice Systems",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained formal development of all 59 comparison targets covering permutation-sector Reynolds projections, density-bath f-sum gap bounds, the 18-state real degenerate doublet, finite-graph Perron-Frobenius twist curvature and two-color winding LSM bounds, the dressed-weight obstruction, three translation-invariant lattice counterexamples (seat/vacancy model with impossibility of ground-state geometry tests, movable local obstacle at arbitrary positive density, and auxiliary-free pure-boson density-interaction ring), self-contained two-row S_N harmonic representation theory and exact [N-1,1] vs [N-2,2] crossing for N >= 4 ring exchange, and exact [3,1] -> [2,1,1] representation reversal in the four-particle five-site repulsive Bose-Hubbard ring at U = 1000. See docs/Proof.md for the full mathematical roadmap."
+    },
+    {
+      "title": "Two soluble models of an antiferromagnetic chain",
+      "authors": [
+        {
+          "name": "Elliott Lieb"
+        },
+        {
+          "name": "Theodore Schultz"
+        },
+        {
+          "name": "Daniel Mattis"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1016/0003-4916(61)90115-4",
+      "location": "Annals of Physics 16, 407–466 (1961)",
+      "note": "Foundational one-dimensional twist variational argument for low-lying excitations. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Theory of Ferromagnetism and the Ordering of Electronic Energy Levels",
+      "authors": [
+        {
+          "name": "Elliott Lieb"
+        },
+        {
+          "name": "Daniel Mattis"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRev.125.164",
+      "location": "Physical Review 125, 164–172 (1962)",
+      "note": "Classical energy-level ordering by Young-diagram dominance for one-dimensional scalar Schrodinger operators with open or hard-wall boundary conditions (explicitly excluding periodic rings). Motivates our exact periodic-ring crossing and Bose-Hubbard reversal theorems. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Commensurability, Excitation Gap, and Topology in Quantum Many-Particle Systems on a Periodic Lattice",
+      "authors": [
+        {
+          "name": "Masaki Oshikawa"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.84.1535",
+      "location": "Physical Review Letters 84, 1535–1538 (2000)",
+      "note": "Background reference on flux threading and momentum shifts on periodic lattices. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Insulator, Conductor, and Commensurability: A Topological Approach",
+      "authors": [
+        {
+          "name": "Masaki Oshikawa"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.90.236401",
+      "location": "Physical Review Letters 90, 236401 (2003); Erratum: Phys. Rev. Lett. 91, 109901 (2003)",
+      "note": "Background discussion of twist-curvature response and order of limits between static Kohn curvature and large-volume dynamics. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Polarization of Interacting Bosons with Spin",
+      "authors": [
+        {
+          "name": "Eli Eisenberg"
+        },
+        {
+          "name": "Elliott H. Lieb"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.89.220403",
+      "location": "Physical Review Letters 89, 220403 (2002)",
+      "note": "Background reference establishing symmetric (maximally polarized) bosonic ground states for spin-independent interactions. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Upper bound of one-magnon excitation and lower bound of effective mass for ferromagnetic spinor Bose and Fermi gases",
+      "authors": [
+        {
+          "name": "Masaya Kunimi"
+        },
+        {
+          "name": "Hiroki Saito"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevA.91.043624",
+      "location": "Physical Review A 91, 043624 (2015)",
+      "note": "Background variational kinetic-energy upper bound for one-magnon excitations in spinor Bose and Fermi systems. Here projection onto the standard permutation sector introduces the structure-factor denominator N - S(q). No theorem from this paper is assumed."
+    },
+    {
+      "title": "Riemannian structure on manifolds of quantum states",
+      "authors": [
+        {
+          "name": "J. P. Provost"
+        },
+        {
+          "name": "G. Vallée"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF02193559",
+      "location": "Communications in Mathematical Physics 76, 289–301 (1980)",
+      "note": "Foundational definition of the Fubini-Study quantum metric g_AA on parameter-dependent quantum ground-state families. No theorem from this paper is assumed."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech",
+      "cond-mat.quant-gas"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20",
+      "81Q10",
+      "20C30",
+      "81V73"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex"
+      }
+    ]
+  },
+  "status": {
+    "scope": "The counts cover Solution.lean, Axioms.lean, and all 119 local proof modules under Perm/. Challenge.lean is a separate Mathlib-only specification file whose 59 named theorem slots are excluded from the proof count; lake comparator checks every slot against the proof closure.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "LSM.reynolds",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.structure_factor",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.multiplicity",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.two_directions",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.nearest",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Bath.density_bath",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Bath.threshold",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Doublet.real_symmetries",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Doublet.degenerate_ground",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Raw.curvature_formula",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Raw.winding_lsm",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Raw.boson_scope",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Raw.all_labels",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Raw.single_label",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Raw.tagged_sector",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Raw.dressed_twist",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Signed.path_signs",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Seat.standard_floor",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Seat.physical_symmetry",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Seat.twist_family",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Seat.asymptotic_ratio",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Seat.no_universal_bound",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Seat.indistinguishable",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Seat.no_metric_test",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Seat.rate_separation",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Seat.no_ratio_test",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Block.translation",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Block.lifts",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Block.connectivity",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Block.one_body",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Block.static_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Block.long_wavelength",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Block.positive_density",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Block.all_copies",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Block.finite_bounds",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Block.fixed_density",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Pure.density_potential",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Pure.arc_bound",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Pure.particle_model",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Pure.particle_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.BH.symmetric_ground",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.BH.energy_reference",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.BH.character_table",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.BH.orthogonal_projections",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.BH.decomposition",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.BH.free_particles",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.BH.three_rows",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Ring.irreducible_rows",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Ring.row_models",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Ring.hook_generator",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Ring.square_generator",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Ring.site_hamiltonian",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Ring.full_eigenspaces",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Ring.crossing",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Ring.strict_exclusion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Ring.four_site_switch",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.Ring.five_floors",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.BH.onsite_pairs",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "LSM.BH.label_types",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "All 59 statements are proved directly from Mathlib with no external spectral-order theorems, perturbation series, or numerical certificates imported into Lean. In the real degenerate doublet, M_+ < M_- is certified algebraically at unit hopping and coupling via an explicit root s in [1/2, 1]. The standard isotypic sector is defined as the span of equivariant zero-sum families with unrestricted multiplicity, and the two-row [N-2, 2] sector is built directly from symmetric harmonic pair functions and explicit column-difference generators without assuming the general classification of S_N irreps. The auxiliary-free pure-boson model covers all L = n + 122 >= 122 using a covering-arc mixture of width w = ceil(sqrt(L)) and mixing parameter exp(-w), bounding exceptional edges via arc intersections. All variational infima use Lean's real-valued sInf on positive-norm vectors (with nonemptiness hypotheses stated explicitly whenever equality of sector infima is asserted, and with p_d = 0 making the dressed product bound vacuous on an empty standard sector). Every twist derivative E''(0) is taken at fixed finite volume before any sequence limit in n."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "All 59 targets were verified on x86_64 Linux in Lean 4.36.0 / Mathlib v4.36.0 by both Lean's default kernel and con-ron (--jobs=2 --verified), and checked against PalomarSubmission static metadata and source requirements. Standalone packaging modified only comments in Challenge.lean and Perm/Model.lean with zero non-comment Lean byte differences across all 122 .lean files. See README.md, docs/Proof.md, and docs/Verification.md."
+  },
+  "alignment": {
+    "targets": [
+      "LSM.reynolds",
+      "LSM.structure_factor",
+      "LSM.multiplicity",
+      "LSM.two_directions",
+      "LSM.nearest",
+      "LSM.Bath.density_bath",
+      "LSM.Bath.threshold",
+      "LSM.Doublet.real_symmetries",
+      "LSM.Doublet.degenerate_ground",
+      "LSM.Raw.curvature_formula",
+      "LSM.Raw.winding_lsm",
+      "LSM.Raw.boson_scope",
+      "LSM.Raw.all_labels",
+      "LSM.Raw.single_label",
+      "LSM.Raw.tagged_sector",
+      "LSM.Raw.dressed_twist",
+      "LSM.Signed.path_signs",
+      "LSM.Seat.standard_floor",
+      "LSM.Seat.physical_symmetry",
+      "LSM.Seat.twist_family",
+      "LSM.Seat.asymptotic_ratio",
+      "LSM.Seat.no_universal_bound",
+      "LSM.Seat.indistinguishable",
+      "LSM.Seat.no_metric_test",
+      "LSM.Seat.rate_separation",
+      "LSM.Seat.no_ratio_test",
+      "LSM.Block.translation",
+      "LSM.Block.lifts",
+      "LSM.Block.connectivity",
+      "LSM.Block.one_body",
+      "LSM.Block.static_response",
+      "LSM.Block.long_wavelength",
+      "LSM.Block.positive_density",
+      "LSM.Block.all_copies",
+      "LSM.Block.finite_bounds",
+      "LSM.Block.fixed_density",
+      "LSM.Pure.density_potential",
+      "LSM.Pure.arc_bound",
+      "LSM.Pure.particle_model",
+      "LSM.Pure.particle_limit",
+      "LSM.BH.symmetric_ground",
+      "LSM.BH.energy_reference",
+      "LSM.BH.character_table",
+      "LSM.BH.orthogonal_projections",
+      "LSM.BH.decomposition",
+      "LSM.BH.free_particles",
+      "LSM.BH.three_rows",
+      "LSM.Ring.irreducible_rows",
+      "LSM.Ring.row_models",
+      "LSM.Ring.hook_generator",
+      "LSM.Ring.square_generator",
+      "LSM.Ring.site_hamiltonian",
+      "LSM.Ring.full_eigenspaces",
+      "LSM.Ring.crossing",
+      "LSM.Ring.strict_exclusion",
+      "LSM.Ring.four_site_switch",
+      "LSM.Ring.five_floors",
+      "LSM.BH.onsite_pairs",
+      "LSM.BH.label_types"
+    ]
+  }
+}

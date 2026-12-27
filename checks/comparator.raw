@@ -1,0 +1,74 @@
+Resolving dependencies
+Building Challenge
+⚠ [18250/18252] Replayed Challenge
+warning: Challenge.lean:80:8: declaration uses `sorry`
+warning: Challenge.lean:84:8: declaration uses `sorry`
+warning: Challenge.lean:90:8: declaration uses `sorry`
+warning: Challenge.lean:95:8: declaration uses `sorry`
+warning: Challenge.lean:102:8: declaration uses `sorry`
+warning: Challenge.lean:180:8: declaration uses `sorry`
+warning: Challenge.lean:194:8: declaration uses `sorry`
+warning: Challenge.lean:234:8: declaration uses `sorry`
+warning: Challenge.lean:242:8: declaration uses `sorry`
+warning: Challenge.lean:322:8: declaration uses `sorry`
+warning: Challenge.lean:332:8: declaration uses `sorry`
+warning: Challenge.lean:341:8: declaration uses `sorry`
+warning: Challenge.lean:345:8: declaration uses `sorry`
+warning: Challenge.lean:359:8: declaration uses `sorry`
+warning: Challenge.lean:392:8: declaration uses `sorry`
+warning: Challenge.lean:398:8: declaration uses `sorry`
+warning: Challenge.lean:430:8: declaration uses `sorry`
+warning: Challenge.lean:487:8: declaration uses `sorry`
+warning: Challenge.lean:491:8: declaration uses `sorry`
+warning: Challenge.lean:496:8: declaration uses `sorry`
+warning: Challenge.lean:532:8: declaration uses `sorry`
+warning: Challenge.lean:535:8: declaration uses `sorry`
+warning: Challenge.lean:541:8: declaration uses `sorry`
+warning: Challenge.lean:544:8: declaration uses `sorry`
+warning: Challenge.lean:548:8: declaration uses `sorry`
+warning: Challenge.lean:552:8: declaration uses `sorry`
+warning: Challenge.lean:618:8: declaration uses `sorry`
+warning: Challenge.lean:624:8: declaration uses `sorry`
+warning: Challenge.lean:627:8: declaration uses `sorry`
+warning: Challenge.lean:629:8: declaration uses `sorry`
+warning: Challenge.lean:632:8: declaration uses `sorry`
+warning: Challenge.lean:635:8: declaration uses `sorry`
+warning: Challenge.lean:638:8: declaration uses `sorry`
+warning: Challenge.lean:653:8: declaration uses `sorry`
+warning: Challenge.lean:658:8: declaration uses `sorry`
+warning: Challenge.lean:665:8: declaration uses `sorry`
+warning: Challenge.lean:717:8: declaration uses `sorry`
+warning: Challenge.lean:725:8: declaration uses `sorry`
+warning: Challenge.lean:732:8: declaration uses `sorry`
+warning: Challenge.lean:741:8: declaration uses `sorry`
+warning: Challenge.lean:796:8: declaration uses `sorry`
+warning: Challenge.lean:803:8: declaration uses `sorry`
+warning: Challenge.lean:806:8: declaration uses `sorry`
+warning: Challenge.lean:812:8: declaration uses `sorry`
+warning: Challenge.lean:816:8: declaration uses `sorry`
+warning: Challenge.lean:822:8: declaration uses `sorry`
+warning: Challenge.lean:825:8: declaration uses `sorry`
+warning: Challenge.lean:882:8: declaration uses `sorry`
+warning: Challenge.lean:887:8: declaration uses `sorry`
+warning: Challenge.lean:889:8: declaration uses `sorry`
+warning: Challenge.lean:892:8: declaration uses `sorry`
+warning: Challenge.lean:896:8: declaration uses `sorry`
+warning: Challenge.lean:900:8: declaration uses `sorry`
+warning: Challenge.lean:914:8: declaration uses `sorry`
+warning: Challenge.lean:922:8: declaration uses `sorry`
+warning: Challenge.lean:927:8: declaration uses `sorry`
+warning: Challenge.lean:938:8: declaration uses `sorry`
+warning: Challenge.lean:945:8: declaration uses `sorry`
+warning: Challenge.lean:948:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, LSM.reynolds, LSM.structure_factor, LSM.multiplicity, LSM.two_directions, LSM.nearest, LSM.Bath.density_bath, LSM.Bath.threshold, LSM.Doublet.real_symmetries, LSM.Doublet.degenerate_ground, LSM.Raw.curvature_formula, LSM.Raw.winding_lsm, LSM.Raw.boson_scope, LSM.Raw.all_labels, LSM.Raw.single_label, LSM.Raw.tagged_sector, LSM.Raw.dressed_twist, LSM.Signed.path_signs, LSM.Seat.standard_floor, LSM.Seat.physical_symmetry, LSM.Seat.twist_family, LSM.Seat.asymptotic_ratio, LSM.Seat.no_universal_bound, LSM.Seat.indistinguishable, LSM.Seat.no_metric_test, LSM.Seat.rate_separation, LSM.Seat.no_ratio_test, LSM.Block.translation, LSM.Block.lifts, LSM.Block.connectivity, LSM.Block.one_body, LSM.Block.static_response, LSM.Block.long_wavelength, LSM.Block.positive_density, LSM.Block.all_copies, LSM.Block.finite_bounds, LSM.Block.fixed_density, LSM.Pure.density_potential, LSM.Pure.arc_bound, LSM.Pure.particle_model, LSM.Pure.particle_limit, LSM.BH.symmetric_ground, LSM.BH.energy_reference, LSM.BH.character_table, LSM.BH.orthogonal_projections, LSM.BH.decomposition, LSM.BH.free_particles, LSM.BH.three_rows, LSM.Ring.irreducible_rows, LSM.Ring.row_models, LSM.Ring.hook_generator, LSM.Ring.square_generator, LSM.Ring.site_hamiltonian, LSM.Ring.full_eigenspaces, LSM.Ring.crossing, LSM.Ring.strict_exclusion, LSM.Ring.four_site_switch, LSM.Ring.five_floors, LSM.BH.onsite_pairs, LSM.BH.label_types, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (18490 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, LSM.reynolds, LSM.structure_factor, LSM.multiplicity, LSM.two_directions, LSM.nearest, LSM.Bath.density_bath, LSM.Bath.threshold, LSM.Doublet.real_symmetries, LSM.Doublet.degenerate_ground, LSM.Raw.curvature_formula, LSM.Raw.winding_lsm, LSM.Raw.boson_scope, LSM.Raw.all_labels, LSM.Raw.single_label, LSM.Raw.tagged_sector, LSM.Raw.dressed_twist, LSM.Signed.path_signs, LSM.Seat.standard_floor, LSM.Seat.physical_symmetry, LSM.Seat.twist_family, LSM.Seat.asymptotic_ratio, LSM.Seat.no_universal_bound, LSM.Seat.indistinguishable, LSM.Seat.no_metric_test, LSM.Seat.rate_separation, LSM.Seat.no_ratio_test, LSM.Block.translation, LSM.Block.lifts, LSM.Block.connectivity, LSM.Block.one_body, LSM.Block.static_response, LSM.Block.long_wavelength, LSM.Block.positive_density, LSM.Block.all_copies, LSM.Block.finite_bounds, LSM.Block.fixed_density, LSM.Pure.density_potential, LSM.Pure.arc_bound, LSM.Pure.particle_model, LSM.Pure.particle_limit, LSM.BH.symmetric_ground, LSM.BH.energy_reference, LSM.BH.character_table, LSM.BH.orthogonal_projections, LSM.BH.decomposition, LSM.BH.free_particles, LSM.BH.three_rows, LSM.Ring.irreducible_rows, LSM.Ring.row_models, LSM.Ring.hook_generator, LSM.Ring.square_generator, LSM.Ring.site_hamiltonian, LSM.Ring.full_eigenspaces, LSM.Ring.crossing, LSM.Ring.strict_exclusion, LSM.Ring.four_site_switch, LSM.Ring.five_floors, LSM.BH.onsite_pairs, LSM.BH.label_types, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 64222 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

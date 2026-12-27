@@ -1,0 +1,18 @@
+UTC start 2026-12-27T08:24:17Z
+UTC end   2026-12-27T08:31:39Z
+Elapsed seconds 442
+One pass, 4 workers, /home/kou/work/lean/permutation-lsm-gap-lean/.lake/audit/verify-0zbq3foq
+PASS sources
+PASS finite
+PASS palomar
+PASS build
+PASS axioms
+PASS comparator
+MATCH axioms.txt
+MATCH build.txt
+MATCH comparator.txt
+MATCH finite.txt
+MATCH palomar.txt
+MATCH sources.txt
+PASS 59 theorems. Both kernels accepted.
+exit 0

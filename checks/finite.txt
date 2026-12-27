@@ -1,0 +1,10 @@
+18-state doublet P(1/2), P(1) -213/16 87
+equal weights and M+ - M- = -6(b-d)^2 before normalization
+S4 contents 6 2 0 -2 -6
+cycle-fixed dimensions in the regular representation 1 0 2 3 0
+ring floors J=3 eps=1 0 10 6 8 24
+Bose-Hubbard 625 configurations 120 clear 505 colliding
+clear cycles 20 20 20 20 20 20
+return paths per clear vertex 16
+2 B^t B = 20 (8 I - 2 K + K^2) on the six cyclic orders
+U=1000 trial upper, threshold, pair lower, other lower -27888/13889 -1003/500 -2487/1240 -5971/3100

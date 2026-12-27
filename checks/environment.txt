@@ -1,0 +1,12 @@
+One-pass Linux VM environment
+Python 3.12.3 PyYAML 6.0.1
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+ec6dd967f0c48435dbf2f5ae7d84920f21051751250f0169c9e6f925f5cddfe1  /opt/palomar/PalomarSubmission/checker-revisions.json
+94fcd7906a1b6c076c0036d742e1c5add8625e49bb474818ec8924576dbf0caa  /opt/palomar/PalomarSubmission/verification-profile.json
+971950a45500ad8ba8c9061eb51716bc1c38f411ff877c447b6de527b23d2c6d  /opt/palomar/PalomarSubmission/scripts/source_requirements.py
+5671baebca65422b9d2d7f76f623aa7c7475f236ffd2d68d1eecef04a333cc9e  /opt/palomar/PalomarSubmission/scripts/verify_submission.py
+264b7da57bd099b7cd4da15b580b32978671a60b8b396c60920f584176224cc3  /opt/palomar/PalomarSubmission/scripts/submission_contract.py
+edbc45ca6d36a62a20856a62a2120ca62d736b00bf05327262d5c23acd18bf0a  /opt/palomar/bin/bwrap
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /opt/palomar/bin/con-ron
+2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798  /home/kou/.elan/toolchains/leanprover--lean4---v4.36.0/bin/leanchecker
+8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5  /home/kou/.elan/toolchains/leanprover--lean4---v4.36.0/bin/leanexport
